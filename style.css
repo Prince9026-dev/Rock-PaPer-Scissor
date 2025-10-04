@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(12, 73, 129);
+}
+/* #main{
+    /* width: 80vh; 
+} */
+h1{
+    text-align: center;
+    background-color: rgb(36, 36, 116);
+    color: rgb(62 171 147);
+    font-family: cursive;
+    font-weight: 400;
+    font-style: italic;
+    height: 4.5rem;
+    align-content: center;
+}
+.image{
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 8.9vh;
+    
+}
+.box{
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 50%;
+}
+.box:hover{
+    border: 6px solid white;
+}
+.bb1{
+    background-color: rgb(33 66 161);
+    text-align: center;
+    align-content: center;
+    font-size: xx-large;
+    font-variant: unicase;
+    color: #abff08;
+}
+.bb2{
+    background-color: rgb(45 125 223);
+    text-align: center;
+    align-content: center;
+    font-size: xx-large;
+    font-variant: unicase;
+    color: #abff08;
+}
+.bb3{
+    background-color: rgb(6 59 137);
+    text-align: center;
+    align-content: center;
+    font-size: xx-large;
+    font-variant: unicase;
+    color: #abff08;
+}
+.sty{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vh;
+    font-size: xxx-large;
+}
+.name{
+    font-size: x-large;
+    color: antiquewhite;
+    .username{
+        width: 18vh;
+        border-radius: 5px;
+        background: black;
+        align-items: center;
+        text-align: center;
+    }
+    .cname{
+        width: 18vh;
+        border-radius: 5px;
+        background: black;
+        align-items: center;
+        text-align: center;
+    }
+
+}
+.restartgame{
+    background-color: aliceblue;
+    border-radius: 5px;
+    align-content: center;
+    text-align: center;
+    margin: 10px;
+    padding: 8px;
+    font-size: xx-large;
+    color: brown;
+}
